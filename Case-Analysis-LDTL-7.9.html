@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warringah case analysis</title>
+<meta name="claude:search" content="A study page transcribing Laying Down the Law’s worked case analysis of Warringah Properties Pty Ltd v Babij [2006] NSWSC 702 (paras 7.9–7.11). The judgment extract and the eleven-step discussion sit side by side, with clickable marginal labels (a)–(k), a label map across paragraphs [1]–[25], and pinpoint links that jump between the two. Looks like an annotated textbook page in teal and highlighter yellow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study: calm, textbook-faithful, precise
+   IDEA the LDTL page itself, with its teal marginal labels made live
+   PICTURE a label map: steps (a)–(k) against judgment paragraphs [1]–[25]
+   COLOUR white paper, ink, LDTL teal, highlighter yellow for the chosen label
+   TYPE Source Sans 3 (judgment, headings, labels) + EB Garamond (LDTL commentary)
+   LAYOUT map across the top; then judgment and discussion side by side, each scrolling; stacked under 1000px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1716);--ink:light-dark(#161a19,#e6ecea);--mut:light-dark(#5b6664,#9fb0ac);--teal:light-dark(#0b7a64,#4cc3a6);--tealbg:light-dark(#e4f3ef,#16302a);--rule:light-dark(#d7e2df,#2a3b37);--hl:light-dark(#fff2a8,#4a4212);--note:light-dark(#fbf6ea,#221f16);--noteb:light-dark(#d8c89a,#6b5d33);--box:light-dark(#fbfdfc,#131e1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(22px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+h1,h2,h3,.sans{font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif}
+h1{font-size:clamp(32px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;color:var(--teal);text-wrap:balance}
+h1 i{font-weight:700}
+.sub{font:16px/1.5 "Source Sans 3",sans-serif;color:var(--mut);margin:0 0 18px}
+h2{font-size:22px;line-height:1.2;color:var(--teal);margin:28px 0 10px}
+.pn{font:600 14px "Source Sans 3",sans-serif;color:var(--teal);margin-right:8px}
+.pg{display:block;font:13px "Source Sans 3",sans-serif;color:var(--mut);text-align:right;border-top:1px dashed var(--rule);margin:10px 0;padding-top:2px}
+ol.al{list-style:none;padding-left:1.2em;margin:8px 0}
+ol.al li{padding-left:2em;text-indent:-2em}
+ol.al a{color:inherit;text-decoration-color:var(--teal)}
+.note{background:var(--note);border:1px solid var(--noteb);border-radius:8px;padding:10px 14px;margin:12px 0;font:15px/1.5 "Source Sans 3",sans-serif}
+.note b:first-child{color:light-dark(#7a5b10,#e0c36d)}
+.gl{font:14px/1.4 "Source Sans 3",sans-serif;color:var(--mut);border-left:3px solid var(--teal);padding:4px 10px;margin:8px 0}
+.gl i{color:var(--teal)}
+dfn{font-style:normal;font-weight:600;color:var(--teal)}
+/* map */
+.mapbox{border:1px solid var(--rule);border-radius:12px;padding:14px;background:var(--box)}
+.map{display:grid;grid-template-columns:minmax(150px,max-content) repeat(26,minmax(22px,1fr));gap:3px;min-width:760px;font:13px "Source Sans 3",sans-serif}
+.map .hd{color:var(--mut);text-align:center;align-self:end}
+.map .rl{background:none;border:0;padding:2px 6px;text-align:left;font:600 14px "Source Sans 3",sans-serif;color:var(--ink);cursor:pointer;border-radius:6px;white-space:nowrap}
+.map .rl span{color:var(--teal);margin-right:6px}
+.map .c{height:24px;border-radius:4px;background:light-dark(#f0f4f3,#18221f)}
+.map button.c{border:0;background:var(--teal);cursor:pointer;padding:0}
+.map .on{outline:3px solid var(--hl);outline-offset:0}
+.map .rl.on{background:var(--hl);outline:0}
+.legend{font:14px "Source Sans 3",sans-serif;color:var(--mut);margin:10px 0 0}
+/* two panes */
+.panes{display:grid;gap:28px}
+@media(min-width:1000px){.panes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pane{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;padding-right:10px}}
+.pane>h2:first-child{margin-top:0}
+.jbox{border:1px solid var(--teal);border-radius:14px;overflow:hidden;font:15.5px/1.55 "Source Sans 3",sans-serif;background:var(--box)}
+.jhead{background:var(--teal);color:#fff;padding:12px 16px}
+.jhead b{font-size:19px}.jhead i{font-weight:700}
+.jbody{padding:6px 16px 14px}
+.catch{font-weight:700}
+.jp{position:relative;padding:6px 8px;margin:4px -8px;border-left:3px solid transparent;border-radius:4px;transition:background .3s}
+.jp.sel{background:var(--hl);border-left-color:var(--teal)}
+.jp.flash{animation:fl 1.6s}
+@keyframes fl{0%,40%{background:var(--tealbg)}}
+@media(prefers-reduced-motion:reduce){.jp.flash{animation:none;background:var(--tealbg)}}
+.chips{float:right;margin:0 0 4px 8px;display:flex;gap:4px}
+.chip{font:700 13px "Source Sans 3",sans-serif;min-width:30px;height:28px;border:1.5px solid var(--teal);color:var(--teal);background:var(--bg);border-radius:14px;cursor:pointer;padding:0 8px}
+.chip:hover,.chip:focus-visible{background:var(--teal);color:#fff;outline:none}
+.chip.on{background:var(--teal);color:#fff}
+blockquote.def{margin:8px 0 8px 14px;font-size:14.5px}
+blockquote.def p{margin:6px 0}
+/* steps */
+.step{border-top:1px solid var(--rule);padding:6px 0 4px;transition:background .3s;border-radius:6px}
+.step.sel{background:color-mix(in srgb,var(--hl) 45%,transparent)}
+.step h3{font-size:19px;margin:10px 0 6px;display:flex;gap:10px;align-items:center}
+.badge{display:inline-grid;place-items:center;min-width:30px;height:26px;border:1.5px solid var(--teal);color:var(--teal);border-radius:13px;font:700 14px "Source Sans 3",sans-serif;padding:0 7px}
+.step p{margin:6px 0}
+.ex{margin:8px 0 8px 18px;font-size:15.5px;line-height:1.5;padding-left:12px;border-left:2px solid var(--rule)}
+.marked{font:14px "Source Sans 3",sans-serif;color:var(--mut);margin:6px 0 10px}
+a.pp,.marked a{color:var(--teal);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--teal);cursor:pointer;white-space:nowrap}
+a.pp:hover,.marked a:hover{background:var(--tealbg)}
+.fn{font:14px/1.5 "Source Sans 3",sans-serif;color:var(--mut);border-top:1px solid var(--rule);margin-top:20px;padding-top:8px}
+.fn p{margin:3px 0}
+sup{font-size:.7em;line-height:0}
+#back{position:fixed;right:16px;bottom:16px;z-index:5;font:600 15px "Source Sans 3",sans-serif;background:var(--teal);color:#fff;border:0;border-radius:22px;padding:0 18px;height:44px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2);display:none}
+#back.show{display:block}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<div class="band"><div class="wrap">
+<h1><i>Warringah Properties v Babij</i>: a worked case analysis</h1>
+<p class="sub">Transcribed from Laying Down the Law (12th ed, 2024), Ch 7, paras 7.9–7.11 (pp 196–205). LDTL’s text is verbatim; page breaks are marked so you can cite as para (page), e.g. 7.11 (p 203).</p>
+
+<div class="note"><b>My note (not LDTL):</b> Click any teal label chip beside a judgment paragraph to jump to LDTL’s discussion of that step and highlight every paragraph carrying that label. Click a pinpoint such as <a class="pp" href="#j21">[21]</a> in the discussion to jump to that paragraph. The “Back” button returns you to where you were. On a wide screen the judgment and the discussion sit side by side.</div>
+
+<h2>Label map: which judgment paragraphs carry each marginal label</h2>
+<div class="mapbox"><div class="scroll"><div class="map" id="map"></div></div>
+<p class="legend">Columns are the case header and paragraphs [1]–[25]; a filled cell means LDTL’s margin bracket for that label covers that paragraph. Click a filled cell to go to the paragraph, or a step name to go to its discussion. (Map built by me from LDTL’s marginal brackets; LDTL puts no (k) label in the margin.)</p></div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap">
+<h2 id="p79"><span class="pn">7.9</span>Two methods of case analysis <span class="pn" style="font-weight:400">(pp 196–197)</span></h2>
+<p>When reading long cases, it can be helpful to highlight (with marginal comments) or note (with page or paragraph references) particular points of interest. In cases where there are several judgments, the name of the judge (or judges, if more than one joined, or agreed with, a judgment) should also be highlighted or noted. If a case does not appear particularly important to the reader it may be sufficient to focus on the following:</p>
+<ol class="al"><li>(a) citation;</li><li>(b) court, including whether single judge, Full Court or Court of Appeal;</li><li>(c) brief statement of material facts;</li><li>(d) ground(s) of appeal and/or issue(s) to be decided;</li><li>(e) reason(s) for decision, including principle(s) of law; and</li><li>(f) decision.</li></ol>
+<p>Where there are multiple grounds of appeal or issues to be decided, steps (d)–(f) will need to be repeated for each ground or issue.</p>
+<p>If a detailed analysis is required, it may be necessary to note a wider range of matters, including some or all of the following:</p>
+<ol class="al" id="detailed"><li><a href="#s-a">(a) citation;</a></li><li><a href="#s-b">(b) court, including whether single judge, Full Court or Court of Appeal;</a></li><span class="pg">p 197</span><li><a href="#s-c">(c) brief statement of material facts;</a></li><li><a href="#s-d">(d) procedural history;</a></li><li><a href="#s-e">(e) grounds for appeal and/or issues to be decided;</a></li><li><a href="#s-f">(f) summary of court’s analysis of law;</a></li><li><a href="#s-g">(g) principle of law to be applied;</a></li><li><a href="#s-h">(h) description of how law was applied to the facts;</a></li><li><a href="#s-i">(i) decision;</a></li><li><a href="#s-j">(j) orders made by the court; and</a></li><li><a href="#s-k">(k) any features of the case suggesting that it should be viewed in its social, cultural or historical context.</a></li></ol>
+<p>Steps (f)–(i) will need to be repeated for each issue that the court discusses. And where the decision includes more than one judgment, these steps may need to be repeated for those issues on which there is a divergence of opinion. Matters (e), (g), (h) and (i) correspond with the steps in the <dfn>IRAC</dfn> methodology (discussed further in <b>Chapters 16</b> and <b>22</b>).</p>
+<p class="gl"><i>IRAC:</i> an acronym for the case analysis method <b>I</b>ssue; <b>R</b>ule; <b>A</b>pplication; <b>C</b>onclusion</p>
+
+<h2><span class="pn">7.10</span>Undertaking an analysis <span class="pn" style="font-weight:400">(p 197)</span></h2>
+<p>Here we provide an example of a case analysis in accordance with the more detailed method. The decision, <i>Warringah Properties Pty Ltd v Babij</i> (‘<i>Warringah Properties</i>’),<sup>8</sup> is extracted below in a slightly edited form, with marginal labels identifying the parts of the decision corresponding with the various points of analysis. This is followed by a brief discussion of each step.</p>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap panes">
+<div class="pane" id="jpane">
+<h2>The judgment extract <span class="pn" style="font-weight:400">(pp 197–201)</span></h2>
+<div class="jbox">
+<div class="jhead"><div class="jp" data-l="a" id="jH1" style="margin:0;padding:2px 0"><b><i>Warringah Properties Pty Ltd v Babij</i> [2006] NSWSC 702</b></div>
+<div class="jp" data-l="b" id="jH2" style="margin:0;padding:2px 0">Supreme Court of New South Wales</div></div>
+<div class="jbody">
+<div class="jp" data-l="b" id="jH3">Malpass AsJ</div>
+<p>10, 14 July 2006</p>
+<p class="catch">Claim for restoration of dividing fence — destroyed by deliberate act — distinction between fence and retaining wall — fence may have other functions — legislative changes — intention of the legislature — indemnity costs and leave.</p>
+<p>JUDGMENT</p>
+<div class="jp" id="j1" data-l="c">[1] The Plaintiff and the Defendants are respectively the owners of adjoining properties. It now seems to be common ground that what has been described as a sandstone structure (the ‘structure’) stood (at least in a rough sense) upon the common boundary between the two properties. The dispute that has ensued between the parties came into being when the Plaintiff demolished the structure on or about 10 May 2005. The active participant on the part of the Plaintiff was the late Mr Humphreys (a director and licensed builder).</div>
+<span class="pg">p 198</span>
+<div class="jp" id="j2" data-l="c">[2] The Court has been told that the Plaintiff acquired its property in or about 2003. It has also been told that the property was acquired for the purposes of redevelopment. The Defendants have lived in their property for many years.</div>
+<div class="jp" id="j3" data-l="c">[3] The Court has before it photographs of the common boundary area prior to demolition. It also has a photograph of that area subsequent to demolition. I shall briefly endeavour to describe in a general sense the boundary area. A rocky outcrop stood on the Plaintiff’s property adjacent to the common boundary. The height of the outcrop is variable. The common boundary is about 14.5 metres in length. The structure extended along the whole length of the common boundary. Looking from the property of the Defendants, at least in part the structure had a height of about 2 metres. Looking from the rocky outcrop on the Plaintiff’s property, at least in part the sandstone structure was about waist high. There was also some wire mesh with stakes on the top of the structure. The Plaintiff has contended that there was fill on its property between the rocky outcrop and the structure and that it was about 1 metre high (this was a matter in issue between the parties). The height of the fill was lower than the height of the structure and was not observable from the property of the Defendants.</div>
+<div class="jp" id="j4" data-l="c">[4] The Plaintiff obtained development approval. Without notice to the Defendants, it proceeded to effect demolition of the sandstone structure and says that it also removed the fill. It is said that it was necessary to demolish the structure and remove the fill to enable the construction of a driveway on the Plaintiff’s property (the driveway being part of the redevelopment). At that time (and for a period thereafter) it was contended by the Plaintiff that the structure was on its property. The late Mr Humphreys gave evidence to that effect.</div>
+<div class="jp" id="j5" data-l="c">[5] Subsequent to the demolition, also without consultation with the Defendants, the Plaintiff erected a paling fence on the common boundary. This replacement fence was not accepted as a satisfactory replacement by the Defendants. During pre-litigation correspondence, the Plaintiff came to take the stance that the sandstone structure was a retaining wall and not a dividing fence (it was then being contended that it retained the fill).</div>
+<div class="jp" id="j6" data-l="d g">[6] The Defendants brought proceedings in the Local Court seeking relief pursuant to s 8 of the <i>Dividing Fences Act 1991</i> (the ‘Act’). It provides a remedy for restoration costs where a dividing fence has been damaged or destroyed by a negligent or deliberate act.</div>
+<div class="jp" id="j7" data-l="d">[7] A contested hearing took place between the parties (it lasted about 2 days). The principal issue was whether or not the structure was a retaining wall or a dividing fence. The Defendants were successful in the proceedings and the Plaintiff was ordered to pay the sum of $26,000.00. It was also ordered to pay costs on an indemnity basis.</div>
+<div class="jp" id="j8" data-l="d e">[8] The Plaintiff has brought an appeal to this Court against both orders. It alleges that there has been error in point of law. It requires a grant of leave to challenge the costs order.</div>
+<div class="jp" id="j9" data-l="d e">[9] The hearing of these proceedings took place on 10 July 2006. Again, the principal issue between the parties was whether or not the structure was a retaining wall or a dividing fence.</div>
+<div class="jp" id="j10" data-l="f">[10] The Act affords the relief that was sought by the Defendants in relation to the restoration of a dividing fence. Section 3 of the Act contains definitions of ‘dividing fence’ and ‘fence’. The definition of ‘fence’ excludes inter alia a ‘retaining wall’. Section 3 does not define a ‘retaining wall’. Some assistance as to the meaning to be given to <span class="pg">p 199</span> those words may be found in what was said in and what was referred to in <i>Kontikis &amp; Anor v Schreiner &amp; Ors</i> (1989) 16 NSWLR 706.</div>
+<div class="jp" id="j11" data-l="f">[11] The Act introduced other provisions which were different to those previously found in its predecessor (the <i>Dividing Fences Act 1951</i> (the ‘1951 Act’)). Sections 7 and 13 thereof (which required contribution in equal proportions) have been replaced by different provisions (see inter alia ss 7 and 14(c)). Liability to contribute in equal proportions is only applicable where the standard of the dividing fence is not greater than the standard for a sufficient dividing fence. The Act now allows the making of orders determining the manner in which contributions for fencing work are to be apportioned or re-apportioned. These changes would appear to have been motivated by observations made in <i>Kontikis</i>.</div>
+<div class="jp" id="j12" data-l="f">[12] <i>Kontikis</i> was decided whilst the 1951 Act was still in force. What was decided therein has been seen to be of relevance to the definition of ‘fence’ that was introduced into the Act. It would seem that a ‘retaining wall’ was expressly excluded so that the definition would accord with the position at common law (the exclusion of a retaining wall did not appear in the 1951 Act). In that case the Court gave consideration to a brick wall and held it was retaining wall and not a dividing fence within the meaning of the 1951 Act.</div>
+<div class="jp" id="j13" data-l="g">[13] The definitions of ‘dividing fence’ and ‘fence’ are as follows:
+<blockquote class="def"><p>‘“dividing fence” means a fence separating the land of adjoining owners, whether on the common boundary of adjoining lands or on a line other than the common boundary.</p>
+<p>“fence” means a structure, ditch or embankment, or a hedge or similar vegetative barrier, enclosing or bounding land, whether or not continuous or extending along the whole of the boundary separating the land of adjoining owners, and includes:</p>
+<p>(a) any gate, cattlegrid or apparatus necessary for the operation of the fence, and<br>(b) any natural or artificial watercourse which separates the land of adjoining owners, and<br>(c) any foundation or support necessary for the support and maintenance of the fence,</p>
+<p>but does not include a retaining wall or a wall which is part of a house, garage or other building’.</p></blockquote></div>
+<div class="jp" id="j14" data-l="g">[14] The definition of ‘fence’ can be seen to be one of great width. Save for the exclusions, it would appear to be contemplated to pick up inter alia any structure that has the characteristics of enclosing or bounding land. A ‘fence’ satisfies the statutory requirements of a ‘dividing fence’ if it separates the land of adjoining owners. The concept of separation has been said to have a functional connotation.</div>
+<div class="jp" id="j15" data-l="g">[15] There has been attack on the expression of reasoning process by the Magistrate (Mr George LCM). In my view, in this case, it is unnecessary to embark on an analysis of his expression of reasoning process. I consider that any demonstrated error would not assist the Plaintiff.</div>
+<div class="jp" id="j16" data-l="h">[16] There is little historical evidence pertaining to the structure (it had been in existence for a very long time). As a consequence, there is a lack of express evidence as to the purpose of its construction. However, what evidence there is compellingly demonstrates that it meets the statutory requirements of both a ‘fence’ and of a <span class="pg">p 200</span> ‘dividing fence’. The structure was at least roughly situated on the common boundary. It extended along the whole boundary. Further, it can be observed that it was a structure that was higher than the fill. It had the characteristics of enclosing or bounding land. It also separated the two properties and performed the function of a dividing fence.</div>
+<div class="jp" id="j17" data-l="h">[17] In the previous paragraph I have mentioned certain of the material that the Magistrate had before him. The mention was not intended to be exhaustive. I consider that not only was the result reached by him reasonably open on the material, it was the correct result.</div>
+<div class="jp" id="j18" data-l="h">[18] It was correct to reach the result that the structure was a ‘fence’ within the meaning of the Act and not a ‘retaining wall’. It was also correct to reach the result that the structure was a ‘dividing fence’ within the meaning of the Act.</div>
+<div class="jp" id="j19" data-l="h">[19] The Plaintiff’s case is dependent on evidence that there was fill behind the structure on the Plaintiff’s property and that it was performing some retaining function in relation to that fill. In my view, even assuming that to be the case, it does not seem to me to be determinative in the circumstances of this case.</div>
+<div class="jp" id="j20" data-l="f">[20] The question of what is a ‘retaining wall’ has been little argued. No definition was presented by counsel. There are dictionary meanings. They are to the effect of it being a wall built to hold back or support material (including earth and water).</div>
+<div class="jp" id="j21" data-l="f g">[21] There may be overlapping of purposes. Apart from being erected to perform the purpose of a separating structure, a ‘fence’ may also serve other functions (such as a function to provide support). In the determination of the question of whether a particular structure is a ‘fence’ it can be expected that each case will turn on its own circumstances (with regard being had inter alia to matters of physical characteristics and function). Even if a fence has a support function, the Court is not precluded from finding that it was a ‘fence’ (see <i>Kontikis</i> pp 711–712). I do not consider that it was intended by the legislature that a structure necessarily fell outside the Act merely because it provided some support or other function.</div>
+<div class="jp" id="j22" data-l="f">[22] Questions concerning onus (relating to the burden to prove that the structure either was or was not a retaining wall) were agitated during the hearing. The questions were not fully argued. They do not have to be decided in this case and are better left for another day.</div>
+<div class="jp" id="j23" data-l="h">[23] In addition to what has already been said, I am not satisfied that there was any error in the awarding of costs on an indemnity basis. It seems to me that the Magistrate was entitled to form strong views as to the conduct of the Plaintiff and to take that conduct into account when dealing with the questions of costs. The Plaintiff had deliberately acted without notice to demolish the structure so that it would not impede its redevelopment. Thereafter it obstructed the restoration of an appropriate dividing fence on the specious bases that the structure had been a retaining wall on its own property. It needlessly put the Defendants to the not inconsiderable expense of propounding defended proceedings to obtain the relief that they were entitled to under the Act. Apart from the absence of manifest error, there is a lack of any other features which would attract the granting of leave.</div>
+<div class="jp" id="j24" data-l="i">[24] In conclusion, it can be said that the Plaintiff had the onus in this appeal to demonstrate error in point of law and that such error justified the disturbing of the <span class="pg">p 201</span> decisions made by the Magistrate. In my view, the Plaintiff failed dismally to discharge that onus.</div>
+<div class="jp" id="j25" data-l="i j">[25] The Summons is dismissed. Save for the costs of a Notice of Motion the Plaintiff is to pay the costs of the proceedings. The costs of that Notice of Motion which was brought to obtain an order for security for costs are presently reserved and can be dealt with by <dfn>Registrar</dfn> Howe in due course.</div>
+<p class="gl"><i>registrar:</i> an official who maintains records, in this instance for a court; court registrars also can decide minor procedural disputes</p>
+</div></div>
+<div class="note"><b>My note (not LDTL):</b> LDTL’s margin bracket on p 201 carries both (i) and (j) and also runs beside the last words of [24]; the (j) tag is shown here on [25], where the orders are.</div>
+</div>
+
+<div class="pane" id="spane">
+<h2><span class="pn">7.11</span>Discussion of each step <span class="pn" style="font-weight:400">(pp 201–205)</span></h2>
+<p>The following provides guidance as to how one might undertake an analysis in accordance with the more detailed paradigm given in <b>7.9</b>.</p>
+
+<section class="step" id="s-a" data-s="a"><h3><span class="badge">a</span>Citation, including name of case:</h3>
+<p>This is fairly straightforward. It is the citation for the case, found at the start of the case report in this example:</p>
+<p class="ex"><i>Warringah Properties Pty Ltd v Babij</i> [2006] NSWSC 702</p>
+<p>Like many cases today, while not reported in an official law report series, this case is available online. The type of citation used is referred to as a ‘medium neutral citation’ (‘MNC’). The citation starts with the names of the parties in italics; 2006 is the year of judgment; NSWSC abbreviates the court name (Supreme Court of New South Wales) and 702 is the case number. (It was the 702nd case decided in 2006 by the New South Wales Supreme Court.) The number at the start of each paragraph in the judgment is a paragraph number. When a case is cited by its MNC, paragraph numbers in square brackets — for example, [23] — are used as <dfn>pinpoint references</dfn> to identify precisely where information can be found, rather than using page numbers as for a law report. See further in <b>Chapter 21</b> on citing law reports in general.</p>
+<p class="gl"><i>pinpoint reference:</i> a reference to a specific page, paragraph, footnote or other section within a source being cited</p></section>
+
+<section class="step" id="s-b" data-s="b"><h3><span class="badge">b</span>Court, including single judge, Full Court or Court of Appeal:</h3>
+<p>The court in which the case is heard is also straightforward. The information is found at the start of the published decision. This is a decision of Associate Justice Malpass — which may be written Malpass AsJ — of the Supreme Court of New South Wales. Among other things, Associate Justices hear applications that arise before trials, conduct certain civil trials, and hear appeals from the Local Court, as in this case.</p></section>
+
+<section class="step" id="s-c" data-s="c"><h3><span class="badge">c</span>Brief statement of material facts:</h3>
+<p>Case reports may contain many facts, not all of which are material. Generally speaking, facts are ‘material’ when they are crucial to the decision made by the court; if these facts were different, the decision would have been different. Which facts are material is often apparent from the relevant legislation. In other cases, this may only become apparent once the judgment has been read and the principles of law identified. It is not always clear whether certain facts are material.</p>
+<p>In the above extract, not all the facts are material. For example, it is not relevant to the outcome that the defendant had lived on the property ‘for many years’: at <a class="pp" href="#j2">[2]</a>. An initial statement of material facts follows:</p>
+<span class="pg">p 202</span>
+<p class="ex">The plaintiff and defendant were owners of adjoining properties separated by a structure along the shared boundary of the properties. Due to the different elevations of the properties the structure was about two metres high on the defendant’s side and waist high on the plaintiff’s. The plaintiff claims there was fill on its side of the structure. Without notice to the defendant, the plaintiff had demolished the structure and subsequently erected, also without notice, a paling fence.</p>
+<p>Actually, the presence of fill turned out to be immaterial in this case: see at <a class="pp" href="#j19">[19]</a>, <a class="pp" href="#j21">[21]</a> and the discussion below at <a class="pp" href="#s-f">(f)</a>, <a class="pp" href="#s-g">(g)</a> and <a class="pp" href="#s-h">(h)</a>.</p>
+<p>It should be noted that in many cases, particularly at first instance, the law is relatively clear-cut and it is the material facts that are in dispute. If a reader’s interest in a decision is its factual reasoning rather than its legal reasoning, a different form of analysis will be called for.</p></section>
+
+<section class="step" id="s-d" data-s="d"><h3><span class="badge">d</span>Procedural history:</h3>
+<p>The procedural history records the steps taken in the proceeding prior to the hearing. This should include mention of the earlier decision(s), if any, by the trial court and lower appeal court. If the substantive case is being heard for the first time — that is, ‘at first instance’ — this should be noted. (Certain procedural issues, for example regarding the admissibility of evidence, may have been addressed in pre-trial hearings.) The procedural history is usually outlined in the headnote. (The case extracted above contains no headnote.) The procedural history for this case may be described as follows:</p>
+<p class="ex">This is a case on appeal to the Supreme Court of New South Wales from a decision of the Local Court of New South Wales. At trial the defendant, Babij (who was the plaintiff at trial but is referred to as the defendant in the appeal), was awarded $26,000 in restoration costs under s 8 of the <i>Dividing Fences Act 1991</i> (NSW): at <a class="pp" href="#j6">[6]–[7]</a>.</p>
+<p>Students may be puzzled as to why Malpass AsJ observes that ‘[t]he <i>Defendants</i> brought proceedings in the Local Court’: at <a class="pp" href="#j6">[6]</a> (emphasis added). Ordinarily the party commencing proceedings is the plaintiff. However, the term ‘defendant’ here refers to the parties’ position in the appeal. Malpass AsJ notes that ‘[t]he Plaintiff has brought an appeal to this Court’: at <a class="pp" href="#j8">[8]</a>. It is more common for the parties in an appeal to be termed appellant and respondent but appeals from the Local Court to the Supreme Court are commenced by summons, and the party commencing proceedings is termed the plaintiff. For clarity, in the remainder of this discussion the more usual terms, appellant and respondent, are used.</p></section>
+
+<section class="step" id="s-e" data-s="e"><h3><span class="badge">e</span>Grounds for appeal and/or issues to be decided:</h3>
+<p>An ‘issue to be decided’ is a question on which the court must rule. The issue may be one of law or of fact, or whether a particular rule or principle applies to the facts. For example, was the defendant negligent? What is the meaning of a statutory provision? On appeal, the court must determine whether the grounds of appeal are made out. In first-instance judgments, as mentioned above, the issue is often purely factual. On appeal the questions may be purely legal, the appellant arguing that the trial court misstated the law. More commonly,<sup>9</sup> appeal courts are presented with issues combining law and fact, the appellant arguing that the trial <span class="pg">p 203</span> judge misinterpreted and misapplied the law. For further discussion of the fact/law distinction, see <b>6.57ff</b>.</p>
+<p>In <i>Warringah Properties</i> there were two grounds of appeal, both a mixture of fact and law. The first was that the primary judge had made a mistake in determining that the structure was a ‘dividing fence’ rather than a ‘retaining wall’. Under s 3 of the Act, ‘fence’ was defined so as ‘to not include a retaining wall’; had the structure been misclassified at trial, the defendant may not have been entitled to compensation. The second was that the primary judge erred in awarding costs on an ‘indemnity basis’, ruling that the appellant on losing the appeal should pay not only the usual <dfn>party/party costs</dfn>, but also <dfn>solicitor/client costs</dfn>: at <a class="pp" href="#j8">[8]</a>. The awarding of indemnity costs generally reflects the court’s disapproval of the way the losing party has conducted its case.</p>
+<p class="gl"><i>party/party costs:</i> the fair and reasonable costs of conducting the litigation, including court fees and the solicitor’s costs; the unsuccessful party is usually ordered to pay the party/party costs of the successful party</p>
+<p class="gl"><i>solicitor/client costs:</i> the professional fees of a solicitor for their services; these are usually more generous than party/party costs</p></section>
+
+<section class="step" id="s-f" data-s="f"><h3><span class="badge">f</span>Summary of court’s analysis of law:</h3>
+<p>Law students and lawyers tend to be most interested in appeal decisions where difficult issues of law have been resolved. In such cases, courts consider primary sources of law (legislation and past cases), possibly some secondary commentaries, and the parties’ competing submissions, to arrive at the correct principle(s) of law to be applied in the instant case. In order to understand the court’s reasoning, it is worthwhile summarising the court’s discussion of past cases, and whether these were followed, disapproved or distinguished, and also any legislation that the present court referred to, and how this was interpreted.</p>
+<p>The first ground of appeal in <i>Warringah Properties</i> raised issues of statutory interpretation. Malpass AsJ considered the legislative definitions of ‘fence’ and ‘dividing fence’ in s 3 of the <i>Dividing Fences Act 1991</i> (NSW). Malpass AsJ stated that the definition of ‘fence’ was ‘of great width’, that it would ‘pick up inter alia any structure that has the characteristics of enclosing or bounding land’, and that a fence would be a dividing fence if it functionally ‘separates the land of adjoining owners’: at <a class="pp" href="#j13">[13]</a>. Malpass AsJ then turned to the question of what constitutes a ‘retaining wall’, observing that there was no definition in the Act: at <a class="pp" href="#j10">[10]</a>. Malpass AsJ noted the dictionary definition, ‘a wall built to hold back or support material’: at <a class="pp" href="#j20">[20]</a>. Malpass AsJ applied <i>Kontikis v Schreiner</i>,<sup>10</sup> decided under the earlier <i>Dividing Fences Act 1951</i>, concluding that even if a fence has this additional support function, that did not preclude it from being a fence rather than a retaining wall: at <a class="pp" href="#j21">[21]</a>.</p>
+<p>There was no legal analysis on the second ground of appeal regarding costs.</p>
+<div class="note"><b>My note (not LDTL):</b> In this extract the words quoted from Malpass AsJ (‘of great width’, ‘pick up inter alia …’, ‘separates the land of adjoining owners’) appear at <a class="pp" href="#j14">[14]</a>; [13] sets out the statutory definitions themselves.</div></section>
+
+<span class="pg">p 204</span>
+<section class="step" id="s-g" data-s="g"><h3><span class="badge">g</span>Principle of law to be applied:</h3>
+<p>The principle of law to be applied is arrived at by the legal analysis summarised above in <a class="pp" href="#s-f">(f)</a>. If the law is in dispute, the analysis can run into the statement of principle. How the principle applies to the facts is discussed in <a class="pp" href="#s-h">(h)</a>.</p>
+<p>Under s 8 of the <i>Dividing Fences Act 1991</i>, a party is entitled to restoration costs where a ‘dividing fence’ has been damaged or destroyed by a negligent or deliberate act: at <a class="pp" href="#j6">[6]</a>. Whether a structure is a fence or ‘retaining wall’ is to be determined on a case-by-case basis through the application of s 3 of the Act. Thus, a fence would include any structure that has the characteristics of ‘enclosing or bounding land’ and a fence would be a dividing fence if it functionally ‘separates the land of adjoining owners’: at <a class="pp" href="#j13">[13]</a>, <a class="pp" href="#j21">[21]</a>. The fact that a fence may also provide support does not preclude it from being a fence (rather than a retaining wall): at <a class="pp" href="#j21">[21]</a>. Note that the effect of s 8 was not analysed by Malpass AsJ, but merely stated, whereas the definitions of ‘dividing fence’ and ‘retaining wall’ were subject to some discussion.</p>
+<p>In relation to the second ground, Malpass AsJ stated that the conduct of the parties was to be taken into account in determining the award of costs: at <a class="pp" href="#j23">[23]</a>.</p></section>
+
+<section class="step" id="s-h" data-s="h"><h3><span class="badge">h</span>Description of how law applied to the facts:</h3>
+<p>Having identified the material facts and the applicable legal principles, it becomes possible to resolve the dispute by applying the law to the facts. This step may be fairly mechanical, or it may require judgement and discretion, depending on the law’s level of abstraction. (Consider, for example, assessments of whether conduct is ‘reasonable’ or ‘offensive’.) It is this application that produces the decision, given in <a class="pp" href="#s-i">(i)</a> below.</p>
+<p>In relation to the first ground of appeal here, Malpass AsJ concluded that the structure was a ‘dividing fence’ within s 3 as it ran along the whole common boundary and was higher than the fill. It therefore bounded the land, separating the two properties, and was not erected merely as a retaining wall to contain the fill: at <a class="pp" href="#j16">[16]</a>.</p>
+<p>As to the second ground of appeal, that of costs on an indemnity basis, Malpass AsJ concluded there had been no error by the lower court as the appellant had deliberately destroyed the fence, obstructed the restoration of an appropriate fence on a ‘specious’ basis, and ‘needlessly’ put the respondents through the costs of embarking on the present litigation: at <a class="pp" href="#j23">[23]</a>. The lower court’s disapproval was reflected in the grant of <dfn>indemnity costs</dfn>.</p></section>
+
+<section class="step" id="s-i" data-s="i"><h3><span class="badge">i</span>Decision:</h3>
+<p>In this step, the outcome of the application of the facts to the law is recorded. The decision will often be briefer than the application of the law or analysis of the law at (i) and (g). If the case is an appeal, then the decision will be to dismiss or uphold the appeal, with various consequent orders.</p>
+<p>In this case, Malpass AsJ determined that the appellant had failed to demonstrate an error of law and dismissed the summons, thus upholding the original decision of the Local Court: at <a class="pp" href="#j24">[24]</a>.</p>
+<div class="note"><b>My note (not LDTL):</b> “at (i) and (g)” is printed this way in LDTL; read in context it seems to mean the application at (h) and the analysis at (f).</div></section>
+
+<span class="pg">p 205</span>
+<section class="step" id="s-j" data-s="j"><h3><span class="badge">j</span>Order made by the court:</h3>
+<p>The orders made by the court can usually be found at the very end of the judgment. They record the legal consequences ordered by the court following its decision. In this case they can be described as follows:</p>
+<p class="ex">Summons dismissed with the appellant to pay costs of the appeal.</p>
+<p>(Malpass AsJ noted that the costs associated with a related notice of motion were to be determined separately by the Supreme Court Registrar in due course.)</p></section>
+
+<section class="step" id="s-k" data-s="k"><h3><span class="badge">k</span>Social, cultural or historical context:</h3>
+<p>Not all judgments will be of interest from a social or cultural context. Some cases, however, may provide interesting insights into views then prevalent regarding, for example, gender, race, or the environment. Cases extracted below provide good examples: <i>Hart v Rankin</i> at <b>7.12</b>; <i>Cohen v Sellar</i><sup>11</sup> at <b>7.51</b>.</p>
+<p><i>Warringah Properties</i> does not contain any notable features in this regard, but it does raise a point of minor historical interest. As mentioned above, s 3 of the legislation then in force defined ‘fence’ so as ‘to not include a retaining wall’. The court concluded that, despite the support function provided by the structure, it ‘was a “fence” within the meaning of the Act and not a “retaining wall”’: at <a class="pp" href="#j18">[18]</a>. The definition in s 3 was amended in 2008 to recognise that a fence can be also be a ‘retaining wall’ where it provides a support function. This is broadly consistent with the reasoning and result in <i>Warringah Properties</i>. Had the legislation been drafted this way originally, the dispute may not have arisen.</p></section>
+
+<div class="fn"><p><sup>8</sup> [2006] NSWSC 702.</p><p><sup>9</sup> <i>Ruddock v Taylor</i> (2005) 222 CLR 612, 627.</p><p><sup>10</sup> (1989) 16 NSWLR 706.</p><p><sup>11</sup> [1926] 1 KB 536.</p></div>
+</div>
+</div></div>
+
+<button id="back" type="button">Back</button>
+
+<script>
+{
+const steps=[["a","Citation"],["b","Court"],["c","Material facts"],["d","Procedural history"],["e","Grounds / issues"],["f","Analysis of law"],["g","Principle of law"],["h","Law applied to facts"],["i","Decision"],["j","Orders"],["k","Context"]];
+const cols=["H"].concat(Array.from({length:25},(_,i)=>String(i+1)));
+const tagged={};
+document.querySelectorAll(".jp[data-l]").forEach(el=>{
+  const key=el.id.startsWith("jH")?"H":el.id.slice(1);
+  el.dataset.l.split(" ").forEach(l=>{(tagged[l]=tagged[l]||{})[key]=tagged[l][key]||el.id;});
+});
+const map=document.getElementById("map");
+let h='<div></div>'+cols.map(c=>`<div class="hd">${c==="H"?"Hdr":c}</div>`).join("");
+steps.forEach(([l,n])=>{
+  h+=`<button class="rl" data-go="s-${l}" data-sel="${l}"><span>(${l})</span>${n}</button>`;
+  h+=cols.map(c=>{const t=tagged[l]&&tagged[l][c];return t?`<button class="c" data-go="${t}" data-sel="${l}" aria-label="(${l}) at ${c==="H"?"case header":"["+c+"]"}" title="(${l}) ${c==="H"?"header":"["+c+"]"}"></button>`:'<div class="c"></div>';}).join("");
+});
+map.innerHTML=h;
+document.querySelectorAll(".jp[data-l]").forEach(el=>{
+  const s=document.createElement("span");s.className="chips";
+  s.innerHTML=el.dataset.l.split(" ").map(l=>`<button class="chip" data-go="s-${l}" data-sel="${l}" aria-label="Go to step (${l})">${l}</button>`).join("");
+  el.prepend(s);
+});
+document.querySelectorAll(".step").forEach(sec=>{
+  const l=sec.dataset.s,t=tagged[l];if(!t)return;
+  const links=Object.keys(t).map(k=>`<a data-go="${t[k]}" href="#${t[k]}">${k==="H"?"case header":"["+k+"]"}</a>`).join(" ");
+  const p=document.createElement("p");p.className="marked";p.innerHTML="Marked ("+l+") in the extract: "+links;
+  sec.querySelector("h3").after(p);
+});
+const back=document.getElementById("back");let origin=null;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function select(l){
+  document.querySelectorAll(".jp").forEach(e=>e.classList.toggle("sel",!!l&&(e.dataset.l||"").split(" ").includes(l)));
+  document.querySelectorAll(".step").forEach(e=>e.classList.toggle("sel",e.dataset.s===l));
+  document.querySelectorAll(".chip,.map [data-sel]").forEach(e=>e.classList.toggle("on",e.dataset.sel===l));
+}
+function go(id,from){
+  const t=document.getElementById(id);if(!t)return;
+  if(from){origin=from;back.textContent="Back";back.classList.add("show");}
+  t.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+  if(t.classList.contains("jp")){t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash");}
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-go],a[href^='#']");if(!b)return;
+  e.preventDefault();
+  const id=b.dataset.go||b.getAttribute("href").slice(1);
+  if(b.dataset.sel)select(b.dataset.sel);
+  else if(id.startsWith("s-"))select(id.slice(2));
+  else if(id.startsWith("j")){const s=b.closest(".step");if(s)select(s.dataset.s);}
+  go(id,b);
+});
+back.addEventListener("click",()=>{if(origin){origin.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});try{origin.focus({preventScroll:true});}catch(_){}}back.classList.remove("show");});
+}
+</script>
+</body>
+</html>
